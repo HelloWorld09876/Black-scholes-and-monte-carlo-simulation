@@ -1,0 +1,3 @@
+Black-Scholes Analytical Price: 30.8815
+d1: 0.235765
+d2: -0.038636

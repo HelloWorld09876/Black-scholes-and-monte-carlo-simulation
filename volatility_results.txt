@@ -1,0 +1,5 @@
+AAPL 5-Year Historical Volatility Calculation
+===========================================
+Daily Std Dev: 0.017286
+Annualized Volatility: 0.274401
+Annualized Volatility (%): 27.44%
